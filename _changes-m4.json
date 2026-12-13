@@ -1,0 +1,57 @@
+{
+  "4.1-ship": [
+    "plugins/software-factory/.claude-plugin/plugin.json (deleted)",
+    "plugins/software-factory/skills/ship/SKILL.md"
+  ],
+  "4.3-package": [
+    "plugins/software-factory/.claude-plugin/plugin.json"
+  ],
+  "4.4-swap": [
+    ".factory/config.json",
+    "package.json",
+    "plugins/software-factory/.claude-plugin/plugin.json (deleted)",
+    "plugins/software-factory/skills/decide/SKILL.md (deleted)",
+    "plugins/software-factory/skills/intake/SKILL.md (deleted)",
+    "plugins/software-factory/skills/plan/SKILL.md (deleted)",
+    "plugins/software-factory/skills/review/SKILL.md (deleted)",
+    "plugins/software-factory/skills/ship/SKILL.md (deleted)",
+    "plugins/software-factory/skills/wire/SKILL.md (deleted)",
+    "server.js",
+    "snipshort/.factory/config.json (deleted)",
+    "snipshort/brief.md (deleted)",
+    "snipshort/decisions/0001-store-expiry-as-absolute-timestamp.md (deleted)",
+    "snipshort/decisions/0002-link-is-expired-at-its-expiry-instant.md (deleted)",
+    "snipshort/decisions/0003-keep-expired-links-no-purge.md (deleted)",
+    "snipshort/decisions/0004-valid-ttl-is-whole-days-1-to-365.md (deleted)",
+    "snipshort/package.json (deleted)",
+    "snipshort/plan.md (deleted)",
+    "snipshort/review.md (deleted)",
+    "snipshort/server.js (deleted)",
+    "snipshort/test/server.test.js (deleted)",
+    "plugins/software-factory/skills/build/SKILL.md (deleted)"
+  ],
+  "4.5-ci": [
+    ".factory/config.json (deleted)",
+    "package.json (deleted)",
+    "server.js (deleted)",
+    "snipshort/.factory/config.json",
+    "snipshort/.github/workflows/ship.yml",
+    "snipshort/brief.md",
+    "snipshort/decisions/0001-store-expiry-as-absolute-timestamp.md",
+    "snipshort/decisions/0002-link-is-expired-at-its-expiry-instant.md",
+    "snipshort/decisions/0003-keep-expired-links-no-purge.md",
+    "snipshort/decisions/0004-valid-ttl-is-whole-days-1-to-365.md",
+    "snipshort/package.json",
+    "snipshort/plan.md",
+    "snipshort/plugins/software-factory/skills/decide/SKILL.md",
+    "snipshort/plugins/software-factory/skills/intake/SKILL.md",
+    "snipshort/plugins/software-factory/skills/plan/SKILL.md",
+    "snipshort/plugins/software-factory/skills/review/SKILL.md",
+    "snipshort/plugins/software-factory/skills/ship/SKILL.md",
+    "snipshort/plugins/software-factory/skills/wire/SKILL.md",
+    "snipshort/review.md",
+    "snipshort/server.js",
+    "snipshort/test/server.test.js",
+    "snipshort/plugins/software-factory/skills/build/SKILL.md"
+  ]
+}

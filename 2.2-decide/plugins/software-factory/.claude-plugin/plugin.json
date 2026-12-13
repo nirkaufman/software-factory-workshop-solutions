@@ -1,0 +1,7 @@
+{
+  "name": "software-factory",
+  "version": "0.1.0",
+  "description": "A seven-skill pipeline — wire, intake, decide, plan, build, review, ship — that turns one real GitHub issue into a planned, reviewed, deployed change. Built module by module in the Professional Vibe Coding in Claude workshop.",
+  "author": { "name": "Nir Kaufman" },
+  "keywords": ["pipeline", "planning", "mcp", "review", "workflow"]
+}

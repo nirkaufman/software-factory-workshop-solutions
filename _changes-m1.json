@@ -1,0 +1,15 @@
+{
+  "1.3-claude-md": [
+    "snipshort/CLAUDE.md"
+  ],
+  "1.5-wire": [
+    "plugins/software-factory/.claude-plugin/plugin.json",
+    "plugins/software-factory/skills/wire/SKILL.md",
+    "snipshort/.factory/config.json",
+    "snipshort/CLAUDE.md (deleted)"
+  ],
+  "1.6-intake": [
+    "plugins/software-factory/skills/intake/SKILL.md",
+    "snipshort/brief.md"
+  ]
+}

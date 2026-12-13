@@ -1,0 +1,39 @@
+name: Ship on demand
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        # npm install, not npm ci — a workshop project built module by module
+        # doesn't reliably have a committed package-lock.json yet. --no-package-lock so
+        # the install doesn't leave an untracked lockfile behind: /ship refuses a dirty tree.
+        run: npm install --no-package-lock
+
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Run /ship headlessly
+        env:
+          # One token, made once with `claude setup-token` (needs a Claude subscription)
+          # and saved as a repo secret. An org that bills per-token instead can set
+          # ANTHROPIC_API_KEY here — claude -p takes either.
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          claude --plugin-dir ./plugins/software-factory \
+                 -p "/software-factory:ship" \
+                 --permission-mode acceptEdits

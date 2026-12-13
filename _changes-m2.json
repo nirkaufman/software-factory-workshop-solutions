@@ -1,0 +1,15 @@
+{
+  "2.2-decide": [
+    "plugins/software-factory/skills/decide/SKILL.md",
+    "snipshort/decisions/0001-store-expiry-as-absolute-timestamp.md"
+  ],
+  "2.4-plan": [
+    "plugins/software-factory/skills/plan/SKILL.md",
+    "snipshort/decisions/0002-link-is-expired-at-its-expiry-instant.md",
+    "snipshort/decisions/0003-keep-expired-links-no-purge.md",
+    "snipshort/decisions/0004-valid-ttl-is-whole-days-1-to-365.md",
+    "snipshort/package.json",
+    "snipshort/plan.md",
+    "snipshort/server.js"
+  ]
+}

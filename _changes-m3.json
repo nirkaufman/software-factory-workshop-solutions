@@ -1,0 +1,15 @@
+{
+  "3.2-build": [
+    "plugins/software-factory/skills/build/SKILL.md",
+    "snipshort/package.json",
+    "snipshort/server.js",
+    "snipshort/test/server.test.js"
+  ],
+  "3.3-build-isolated": [
+    "plugins/software-factory/skills/build/SKILL.md"
+  ],
+  "3.5-review": [
+    "plugins/software-factory/skills/review/SKILL.md",
+    "snipshort/review.md"
+  ]
+}
